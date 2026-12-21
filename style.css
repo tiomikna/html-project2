@@ -1,0 +1,149 @@
+html,
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    text-align: center;
+    color: #333;
+}
+
+section {
+    padding: 0;
+    margin: 0;
+}
+
+h1,h2,h3,h4 {
+    color: #5BC0BE;
+}
+
+.btn {
+    display: inline-block;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    background: #5BC0BE;
+    display: inline-block;
+    margin-bottom: 40px;
+    width: 200px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+p {
+    font-family: "Merriweather", serif;
+    font-size: 20px;
+}
+
+.about > img {
+    border-radius: 50%;
+    margin-bottom: 30px;
+    width: 200px;
+}
+
+.bottom-container {
+    background-color: #5BC0BE;
+    padding: 50px 0 20px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.bottom-container {
+    width: 100%;
+    margin: 0;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.contact {
+    padding-bottom: 40px;
+    padding-top: 10%;
+}
+
+.contact > h2 {
+    margin-bottom: 20px;
+}
+
+.contact > h4 {
+    color: #125d5f;
+}
+
+.footer-link {
+    color: #2f7472;
+}
+
+.about {
+    padding-top: 10%;
+    padding-bottom: 40px;
+}
+
+h1 {
+    font-size: 4rem;
+    font-weight: 100;
+    margin-bottom: 30px;
+}
+
+.dot-divider {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 80px 0;
+}
+
+.dot-divider span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #f2f0ee;
+}
+ 
+section h2 {
+    font-size: 3rem;
+    font-weight: 300;
+    margin-bottom: 100px;
+}
+
+.interests,.travel  {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto 80px;
+    padding: 0 20px;
+}
+
+.interests video,.travel img {
+    flex: 0 0 35%;
+    width: 35%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    object-position: top;
+}
+
+.skills-text1,.skills-text2 {
+    flex: 1;
+    max-width: 600px;
+}
+
+.skills-text1 h4,.skills-text2 h4 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.skills-text1 p,.skills-text2 p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+
+
+
